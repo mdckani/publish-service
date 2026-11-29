@@ -1,0 +1,10 @@
+target/
+.vscode/
+.bsp/
+.metals/
+.bloop/
+project/target/
+project/project/
+.idea/
+.scalafmt.conf
+*.log
